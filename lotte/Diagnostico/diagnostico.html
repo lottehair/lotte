@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diagnóstico Capilar</title>
+  <link rel="stylesheet" href="diagnostico.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <img src="lotte.png" alt="Logo" class="logo">
+  </header>
+    <div class="title">
+     <h1>Descubra seu Cronograma Capilar</h1>
+     <p>Responda ao diagnóstico e receba um plano personalizado.</p>
+    </div>
+  <main class="quiz-container">
+    <!-- Perguntas -->
+    <form id="quizForm">
+      <div class="quiz-step active">
+        <h2>1. Qual é o seu tipo de cabelo?</h2>
+        <label><input type="radio" name="tipo" value="liso"> Liso</label>
+        <label><input type="radio" name="tipo" value="ondulado"> Ondulado</label>
+        <label><input type="radio" name="tipo" value="cacheado"> Cacheado</label>
+        <label><input type="radio" name="tipo" value="crespo"> Crespo</label>
+        <button type="button" class="next-btn">Próximo</button>
+      </div>
+
+      <div class="quiz-step">
+        <h2>2. Qual é a principal necessidade do seu cabelo?</h2>
+        <label><input type="radio" name="necessidade" value="frizz"> Controlar o frizz</label>
+        <label><input type="radio" name="necessidade" value="ressecamento"> Combater ressecamento</label>
+        <label><input type="radio" name="necessidade" value="queda"> Reduzir queda</label>
+        <label><input type="radio" name="necessidade" value="brilho"> Mais brilho</label>
+        <button type="button" class="prev-btn">Voltar</button>
+        <button type="button" class="next-btn">Próximo</button>
+      </div>
+
+      <div class="quiz-step">
+        <h2>3. Você faz química ou coloração?</h2>
+        <label><input type="radio" name="quimica" value="sim"> Sim</label>
+        <label><input type="radio" name="quimica" value="nao"> Não</label>
+        <button type="button" class="prev-btn">Voltar</button>
+        <button type="button" class="next-btn">Próximo</button>
+      </div>
+
+      <div class="quiz-step">
+        <h2>4. Qual a frequência de lavagem?</h2>
+        <label><input type="radio" name="lavagem" value="diaria"> Todos os dias</label>
+        <label><input type="radio" name="lavagem" value="media"> 3 a 4 vezes por semana</label>
+        <label><input type="radio" name="lavagem" value="baixa"> 1 a 2 vezes por semana</label>
+        <button type="button" class="prev-btn">Voltar</button>
+        <button type="button" class="next-btn">Próximo</button>
+      </div>
+
+      <div class="quiz-step">
+        <h2>5. Qual é o seu objetivo principal?</h2>
+        <label><input type="radio" name="objetivo" value="forca"> Força</label>
+        <label><input type="radio" name="objetivo" value="crescimento"> Crescimento</label>
+        <label><input type="radio" name="objetivo" value="brilho"> Brilho</label>
+        <label><input type="radio" name="objetivo" value="definicao"> Definição</label>
+        <button type="button" class="prev-btn">Voltar</button>
+        <button type="submit" class="submit-btn">Ver Resultado</button>
+      </div>
+    </form>
+
+    <!-- Resultado -->
+    <section id="resultado" class="resultado hidden">
+      <h2>Seu cronograma capilar personalizado</h2>
+      <div id="cronograma"></div>
+      <div id="recomendacoes"></div>
+      <button onclick="window.location.reload()">Refazer diagnóstico</button>
+    </section>
+  </main>
+
+  <script src="diagnostico.js"></script>
+</body>
+ <footer>
+    <div class="footer">
+
+    </div>
+  </footer>
+</html>
